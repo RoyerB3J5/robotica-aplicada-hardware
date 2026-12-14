@@ -1,0 +1,103 @@
+<?xml version="1.0"?>
+<!-- Brazo 4GDL acople directo - generado desde Brazo_4GDL_acople_directo.step (HOME, todas las q = 0).
+     Unidades SI. Masas: PLA 1240 kg/m3 x 55 % efectivo; servo 20 kg.cm = 60 g; MG90S 13.4 g; pot 9.4 g. -->
+<robot name="brazo_4gdl">
+  <material name="azul"><color rgba="0.10 0.33 0.80 1"/></material>
+  <material name="blanco"><color rgba="0.95 0.95 0.94 1"/></material>
+  <material name="servo"><color rgba="0.10 0.10 0.11 1"/></material>
+  <material name="pot"><color rgba="0.70 0.70 0.72 1"/></material>
+  <link name="base_link">
+    <inertial><origin xyz="0.007229 0.007543 0.028005" rpy="0 0 0"/><mass value="0.28122"/>
+      <inertia ixx="3.7995e-04" ixy="-6.1576e-05" ixz="-2.4953e-05" iyy="4.4790e-04" iyz="-1.6075e-05" izz="6.3418e-04"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/base_link_azul.stl"/></geometry><material name="azul"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/base_link_servo.stl"/></geometry><material name="servo"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/base_link_pot.stl"/></geometry><material name="pot"/></visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/base_link_colision.stl"/></geometry></collision>
+  </link>
+  <link name="link1_cintura">
+    <inertial><origin xyz="0.000025 -0.001021 0.027301" rpy="0 0 0"/><mass value="0.14312"/>
+      <inertia ixx="1.1530e-04" ixy="8.5542e-08" ixz="-1.2778e-08" iyy="9.1463e-05" iyz="4.1833e-06" izz="8.4527e-05"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link1_cintura_azul.stl"/></geometry><material name="azul"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link1_cintura_servo.stl"/></geometry><material name="servo"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link1_cintura_blanco.stl"/></geometry><material name="blanco"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link1_cintura_pot.stl"/></geometry><material name="pot"/></visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link1_cintura_colision.stl"/></geometry></collision>
+  </link>
+  <link name="link2_hombro">
+    <inertial><origin xyz="0.000027 -0.001813 0.087808" rpy="0 0 0"/><mass value="0.13426"/>
+      <inertia ixx="1.8229e-04" ixy="8.2280e-08" ixz="-2.6434e-08" iyy="1.3588e-04" iyz="1.6548e-07" izz="6.3198e-05"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link2_hombro_azul.stl"/></geometry><material name="azul"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link2_hombro_pot.stl"/></geometry><material name="pot"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link2_hombro_servo.stl"/></geometry><material name="servo"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link2_hombro_blanco.stl"/></geometry><material name="blanco"/></visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link2_hombro_colision.stl"/></geometry></collision>
+  </link>
+  <link name="link3_codo">
+    <inertial><origin xyz="0.000027 -0.001730 0.079650" rpy="0 0 0"/><mass value="0.13164"/>
+      <inertia ixx="1.5634e-04" ixy="8.2576e-08" ixz="-1.9704e-08" iyy="1.1252e-04" iyz="8.6341e-07" izz="6.0164e-05"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link3_codo_azul.stl"/></geometry><material name="azul"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link3_codo_pot.stl"/></geometry><material name="pot"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link3_codo_servo.stl"/></geometry><material name="servo"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link3_codo_blanco.stl"/></geometry><material name="blanco"/></visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link3_codo_colision.stl"/></geometry></collision>
+  </link>
+  <link name="link4_muneca">
+    <inertial><origin xyz="-0.005614 0.001647 0.055547" rpy="0 0 0"/><mass value="0.05687"/>
+      <inertia ixx="6.4674e-05" ixy="1.8390e-06" ixz="6.3925e-06" iyy="4.8256e-05" iyz="-5.3115e-06" izz="3.6881e-05"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link4_muneca_servo.stl"/></geometry><material name="servo"/></visual>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link4_muneca_blanco.stl"/></geometry><material name="blanco"/></visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/link4_muneca_colision.stl"/></geometry></collision>
+  </link>
+  <link name="dedo_A_motor">
+    <inertial><origin xyz="0.001787 -0.009001 0.021794" rpy="0 0 0"/><mass value="0.00472"/>
+      <inertia ixx="1.9471e-06" ixy="4.2326e-09" ixz="-1.6408e-07" iyy="1.9720e-06" iyz="5.3080e-08" izz="1.1494e-07"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/dedo_A_motor_blanco.stl"/></geometry><material name="blanco"/></visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/dedo_A_motor_colision.stl"/></geometry></collision>
+  </link>
+  <link name="dedo_B_libre">
+    <inertial><origin xyz="-0.001864 -0.009211 0.022770" rpy="0 0 0"/><mass value="0.00452"/>
+      <inertia ixx="1.8367e-06" ixy="-2.4766e-09" ixz="1.5597e-07" iyy="1.8671e-06" iyz="3.1331e-08" izz="1.0510e-07"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/dedo_B_libre_blanco.stl"/></geometry><material name="blanco"/></visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="package://brazo_4gdl_description/meshes/dedo_B_libre_colision.stl"/></geometry></collision>
+  </link>
+  <joint name="q1_cintura" type="revolute">
+    <parent link="base_link"/><child link="link1_cintura"/>
+    <origin xyz="0.0000 0.0000 0.0566" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="-1.5708" upper="1.5708" effort="1.8" velocity="6.0"/>
+    <dynamics damping="0.0" friction="0.0"/>
+  </joint>
+  <joint name="q2_hombro" type="revolute">
+    <parent link="link1_cintura"/><child link="link2_hombro"/>
+    <origin xyz="0.0000 0.0000 0.0460" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-1.5708" upper="1.5708" effort="1.8" velocity="6.0"/>
+    <dynamics damping="0.0" friction="0.0"/>
+  </joint>
+  <joint name="q3_codo" type="revolute">
+    <parent link="link2_hombro"/><child link="link3_codo"/>
+    <origin xyz="0.0000 0.0000 0.1100" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-1.5708" upper="1.5708" effort="1.8" velocity="6.0"/>
+    <dynamics damping="0.0" friction="0.0"/>
+  </joint>
+  <joint name="q4_muneca" type="revolute">
+    <parent link="link3_codo"/><child link="link4_muneca"/>
+    <origin xyz="0.0000 0.0000 0.1000" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-1.5708" upper="1.5708" effort="1.8" velocity="6.0"/>
+    <dynamics damping="0.0" friction="0.0"/>
+  </joint>
+  <!-- Garra: dedo A movido por el MG90S; dedo B arrastrado por los engranajes (z = 20, iguales): q_B = -q_A.
+       q_A = 0 cerrado; q_A negativo abre. -->
+  <joint name="garra_dedo_A" type="revolute">
+    <parent link="link4_muneca"/><child link="dedo_A_motor"/>
+    <origin xyz="-0.01005 0 0.08000" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-0.6981" upper="0.0" effort="0.18" velocity="6.0"/>
+  </joint>
+  <joint name="garra_dedo_B" type="revolute">
+    <parent link="link4_muneca"/><child link="dedo_B_libre"/>
+    <origin xyz="0.01005 0 0.08000" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0.0" upper="0.6981" effort="0.18" velocity="6.0"/>
+    <mimic joint="garra_dedo_A" multiplier="-1" offset="0"/>
+  </joint>
+  <link name="tcp"/>
+  <joint name="tcp_joint" type="fixed"><parent link="link4_muneca"/><child link="tcp"/>
+    <origin xyz="0 0 0.1250" rpy="0 0 0"/></joint>
+</robot>

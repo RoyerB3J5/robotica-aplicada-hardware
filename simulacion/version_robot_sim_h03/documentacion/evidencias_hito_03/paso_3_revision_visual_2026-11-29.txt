@@ -1,0 +1,5 @@
+Reporte de Royer desde la revisión visual en CoppeliaSim, 29 de noviembre de 2026.
+Al intentar cerrar la pinza después de ajustar manualmente el brazo y desplazar el carro, el panel mostró: `Pinza: abierta · Tubo: fallo · Estado: fuera rango`.
+La telemetría visible del tubo fue aproximadamente (x=+0.190, y=-0.009, z=+0.124 m). Articulaciones visibles: cintura +0.120, hombro +0.609, codo +1.250 y muñeca +1.200 rad.
+En la vista, la pinza queda al costado del tubo; no se reconoce una toma. Esta ejecución no pasó la condición geométrica de agarre y no llegó a elevación.
+Las pruebas integradas A/B documentadas usan la pose nominal en la escena automatizada; no reproducen las coordenadas de base de esta sesión ni validan esta apariencia. El paso 3 permanece abierto hasta obtener una pose de toma visualmente alineada y reproducible.

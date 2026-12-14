@@ -1,0 +1,24 @@
+0.01 modo_estado=DETENIDO,inicio
+0.10 mision_estado=INACTIVO,espera,ninguna
+10.01 garra_estado=1,detenida,libre,parada
+INICIO: tiempo=10.01 odom=(3.958143280146009e-05, -6.823220055198657e-07, 0.10140027131866211, 0.0007930984571245067, -1.4223709714602108e-05, 0.0006975572909315618) tubo=1796100579,223118214,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796100579,223118214,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+DERIVA_REPRODUCIDA: tiempo=74.57 odom=(0.045004582239754946, 0.0029479240226521113, 0.10149900228399915, 0.00034728107951838196, 0.00016915096212654336, 0.00040734840301846764) tubo=1796100648,607192629,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796100648,607192629,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+74.58 modo_estado=AUTO,ninguna
+74.67 mision_estado=PREPARACION,abrir,ninguna
+74.69 garra_estado=1,moviendo,libre,ninguna
+74.77 garra_estado=1,abierta,libre,ninguna
+74.77 mision_estado=PREPARACION,viaje,ninguna
+76.17 mision_estado=VIAJE_A,navegar,ninguna
+78.87 mision_estado=TOMA,aproximar,ninguna
+81.67 mision_estado=TOMA,cerrar,ninguna
+81.79 garra_estado=1,moviendo,libre,ninguna
+81.87 garra_estado=1,cerrada,sujeto,ninguna
+81.87 mision_estado=TOMA,retirar,ninguna
+82.87 mision_estado=VIAJE_B,navegar,ninguna
+168.46 garra_estado=1,detenida,sujeto,parada
+168.66 mision_estado=FALLO,bloqueado,navegacion_tubo_sujeto_pinza_no_cerrada
+FINAL: tiempo=168.66 odom=(-0.038879577088638366, -0.6330857484790522, 0.10148331611626767, 0.0002792148595666392, 2.8803572026141883e-05, 0.0004819351183512212) tubo=1796100749,405397366,-0.114445143,-0.461002975,0.137509973,0.999947179 garra=1796100749,405397366,1,detenida,sujeto,parada mision=FALLO,bloqueado,navegacion_tubo_sujeto_pinza_no_cerrada modo=AUTO,ninguna
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/ros2_ws/src/brazo_4gdl_coppelia/hito_07/observar.py", line 78, in <module>
+    if node.phase() != 'FINALIZADO' or node.values['garra_estado'].split(',')[4] != 'entregado': raise RuntimeError('misión sin entrega confirmada')
+RuntimeError: misión sin entrega confirmada

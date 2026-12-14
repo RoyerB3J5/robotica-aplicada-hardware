@@ -1,0 +1,30 @@
+{
+  "aviso": "Plantilla de levantamiento, no activa hardware ni sustituye verificación física",
+  "placa": {"descripcion_informada": "ESP32-S3-CAM", "variante_y_pines_verificados": null},
+  "base": {
+    "via_m": 0.325,
+    "modelo_motores_informado": "JGA25-370 12 V",
+    "radio_efectivo_m": null,
+    "cuentas_cuadratura_x4_por_vuelta_rueda": null,
+    "ruedas": {
+      "DI": {"signo_encoder": null, "kp": null, "ki": null},
+      "TI": {"signo_encoder": null, "kp": null, "ki": null},
+      "DD": {"signo_encoder": null, "kp": null, "ki": null},
+      "TD": {"signo_encoder": null, "kp": null, "ki": null}
+    },
+    "driver_modelo_confirmado": null,
+    "periodo_control_s": null,
+    "limite_velocidad_rad_s": null
+  },
+  "brazo": {
+    "servos_articulares_informados": "DSSERVO DS3218, 180 grados, informado por Royer",
+    "giro_horario": "hipótesis comunicada, vista y montaje por verificar para cada articulación",
+    "referencias_sin_retroalimentacion_externa": true,
+    "canales_pca_y_limites_confirmados": null,
+    "comportamiento_fallo_verificado": null,
+    "notas": "Quedarse quieto es la intención; requiere definir alimentación y retención física."
+  },
+  "seguridad": {"parada_fisica_cableado_y_efecto_verificados": null, "niveles_arranque_verificados": null},
+  "imu": {"modelo_informado": "MPU6050", "direccion_y_orientacion_confirmadas": null},
+  "bateria": {"tipo": "LiPo 3S", "divisor_y_calibracion_verificados": null}
+}

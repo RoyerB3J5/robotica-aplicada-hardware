@@ -1,0 +1,6 @@
+MISION INACTIVO,espera,ninguna
+MISION PREPARACION,abrir,ninguna
+MISION PREPARACION,viaje,ninguna
+MISION VIAJE_A,navegar,ninguna
+MISION FALLO,bloqueado,navegacion_navegacion_o_docking_fallido
+RESULTADO FALLO,bloqueado,navegacion_navegacion_o_docking_fallido

@@ -1,0 +1,13 @@
+MISION INACTIVO,espera,ninguna
+MISION PREPARACION,abrir,ninguna
+MISION PREPARACION,viaje,ninguna
+MISION VIAJE_A,navegar,ninguna
+MISION TOMA,aproximar,ninguna
+MISION TOMA,cerrar,ninguna
+MISION TOMA,retirar,ninguna
+MISION VIAJE_B,navegar,ninguna
+MISION ENTREGA,bajar,ninguna
+MISION ENTREGA,abrir,ninguna
+MISION ENTREGA,retirar,ninguna
+MISION FINALIZADO,entregado,ninguna
+RESULTADO FINALIZADO,entregado,ninguna

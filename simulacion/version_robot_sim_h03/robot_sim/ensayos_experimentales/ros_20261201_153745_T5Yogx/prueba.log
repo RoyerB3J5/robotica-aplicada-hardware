@@ -1,0 +1,13 @@
+FASE INACTIVO,espera,ninguna
+FASE PREPARACION,abrir,ninguna
+FASE PREPARACION,viaje,ninguna
+FASE VIAJE_A,navegar,ninguna
+FASE TOMA,aproximar,ninguna
+FASE TOMA,cerrar,ninguna
+FASE TOMA,retirar,ninguna
+FASE VIAJE_B,navegar,ninguna
+FASE ENTREGA,bajar,ninguna
+FASE ENTREGA,abrir,ninguna
+FASE ENTREGA,retirar,ninguna
+FASE FINALIZADO,entregado,ninguna
+OK: mision integrada por mux informa entrega; requiere validacion visual

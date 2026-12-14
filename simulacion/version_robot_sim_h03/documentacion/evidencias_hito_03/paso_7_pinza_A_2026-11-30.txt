@@ -1,0 +1,22 @@
+ESTADO lista,ninguna
+TOMA inactiva,ninguna
+OK telemetría completa
+OK apertura
+OK rechazo de toma fuera de rango
+OK reapertura tras toma fallida
+TOMA aproximando,ninguna
+TOMA descendiendo,ninguna
+TOMA listo,ninguna
+OK respuesta de preparación de toma
+OK aproximación y descenso IK alcanzados; objetivo dentro de límites
+TOMA error,pinza_no_abierta
+OK toma confirmada
+OK estado y posición del tubo disponibles
+ESTADO elevando,ninguna
+ESTADO viaje,ninguna
+OK elevación coordinada
+OK avance con tubo sujeto
+OK parada después del avance
+OK tubo acompaña a la base y sigue vertical
+ESTADO lista,ninguna
+OK liberación fuera de zona reportada

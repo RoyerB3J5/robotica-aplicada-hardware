@@ -1,0 +1,7 @@
+MISION INACTIVO,espera,ninguna
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/documentacion/probar_paso_4_mision.py", line 65, in <module>
+    main()
+  File "/home/royerbj/proyecto_ra/documentacion/probar_paso_4_mision.py", line 47, in main
+    raise RuntimeError('AUTO no habilitado: '+node.mode)
+RuntimeError: AUTO no habilitado: DETENIDO,sin_reposo_telemetria_o_fuente

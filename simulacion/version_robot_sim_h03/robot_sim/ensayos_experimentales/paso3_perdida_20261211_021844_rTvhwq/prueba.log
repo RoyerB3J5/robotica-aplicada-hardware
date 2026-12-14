@@ -1,0 +1,9 @@
+NAV inactivo,esperando_orden,-
+NAV avanzar,ninguna,A
+NAV error,docking_sin_referencia,A
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/documentacion/probar_perdida_atraque_ros.py", line 108, in <module>
+    main()
+  File "/home/royerbj/proyecto_ra/documentacion/probar_perdida_atraque_ros.py", line 90, in main
+    assert node.nav == 'error,'+reason+',A', 'resultado inesperado: '+node.nav
+AssertionError: resultado inesperado: error,docking_sin_referencia,A

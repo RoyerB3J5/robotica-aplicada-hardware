@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/version_robot_sim_h03/robot_sim/probar_ros_manual.py", line 54, in <module>
+    if __name__=='__main__': main()
+  File "/home/royerbj/proyecto_ra/version_robot_sim_h03/robot_sim/probar_ros_manual.py", line 39, in main
+    assert n.wait(lambda:n.mode=='MANUAL',5), 'mux no habilito MANUAL'
+AssertionError: mux no habilito MANUAL

@@ -1,0 +1,4 @@
+NAV inactivo,esperando_orden,-
+NAV avanzar,ninguna,A
+NAV llegado,docking_convergido,A
+RESULTADO llegado,docking_convergido,A

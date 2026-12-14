@@ -1,0 +1,2 @@
+t_s,x_real,y_real,th_real_deg,x_odom,y_odom,th_odom_deg,v,w,paso,fase,q1_deg,q2_deg,q3_deg,q4_deg,garra_deg,con_tubo
+0.000,0.21000,0.28800,3.000,0.20000,0.30000,0.000,0.0000,0.0000,1,nav,-30.000,-41.301,-1.027,42.329,6.50,0

@@ -1,0 +1,17 @@
+[CoppeliaSimClient]   loading the CoppeliaSim library...
+[CoppeliaSimClient:loadinfo]   done.
+[CoppeliaSimClient:loadinfo]   launching CoppeliaSim...
+[CoppeliaSim:loadinfo]   Application directory is /home/royerbj/CoppeliaSim_Edu_V4_7_0_rev4_Ubuntu22_04
+[CoppeliaSim:loadinfo]   user settings file is /home/royerbj/.CoppeliaSim/usrset.txt
+[CoppeliaSim:loadinfo]   CoppeliaSim v4.7.0 (rev. 4), flavor: 1, linux
+[CoppeliaSim:loadinfo]   plugin simIK0: loading...
+[CoppeliaSim:loadinfo]   plugin simIK0: done.
+[CoppeliaSim:loadinfo]   primary screen physical dots per inch: 100
+[CoppeliaSim:loadinfo]   display scaling (guessed): 104
+qt.qpa.xcb: could not connect to display :99
+qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, wayland-egl, wayland, wayland-xcomposite-egl, wayland-xcomposite-glx, xcb.
+
+./coppeliaSim.sh: line 33:  5450 Aborted                 (core dumped) "$dirname/$appname" "${PARAMETERS[@]}"

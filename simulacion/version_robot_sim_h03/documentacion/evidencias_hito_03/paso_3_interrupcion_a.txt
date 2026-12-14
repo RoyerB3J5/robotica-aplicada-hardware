@@ -1,0 +1,17 @@
+OK telemetría completa
+OK apertura
+OK rechazo de toma fuera de rango
+OK reapertura tras toma fallida
+OK articulación 2 a toma
+OK articulación 3 a toma
+OK articulación 4 a toma
+OK toma confirmada
+OK estado y posición del tubo disponibles
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/ros2_ws/src/brazo_4gdl_coppelia/hito_03/.prueba_ros_temporal.py", line 69, in <module>
+    if __name__=='__main__': main()
+  File "/home/royerbj/proyecto_ra/ros2_ws/src/brazo_4gdl_coppelia/hito_03/.prueba_ros_temporal.py", line 53, in main
+    n.pump(lambda:n.transfer[2]=='viaje',25,'elevación coordinada')
+  File "/home/royerbj/proyecto_ra/ros2_ws/src/brazo_4gdl_coppelia/hito_03/.prueba_ros_temporal.py", line 36, in pump
+    raise RuntimeError(f'{msg}; garra={self.g}; juntas={self.arm}')
+RuntimeError: elevación coordinada; garra=['1795987900', '850365134', '1', 'cerrada', 'sujeto', 'ninguna']; juntas=[[1e-09, 9e-09, 1e-09], [0.638318728, -0.001558146, 0.629449992], [1.231255181, 0.00016955, 1.230974844], [1.290666399, -0.0, 1.290666399]]

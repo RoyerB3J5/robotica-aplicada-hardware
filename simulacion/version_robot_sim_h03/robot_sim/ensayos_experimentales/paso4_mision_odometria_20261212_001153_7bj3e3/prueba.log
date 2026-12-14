@@ -1,0 +1,8 @@
+MISION INACTIVO,espera,ninguna
+MISION PREPARACION,abrir,ninguna
+MISION PREPARACION,viaje,ninguna
+MISION VIAJE_A,navegar,ninguna
+MISION TOMA,aproximar,ninguna
+MISION TOMA,cerrar,ninguna
+MISION FALLO,bloqueado,fallo_agarre_fuera_tolerancia,ninguna,ninguna
+RESULTADO FALLO,bloqueado,fallo_agarre_fuera_tolerancia,ninguna,ninguna

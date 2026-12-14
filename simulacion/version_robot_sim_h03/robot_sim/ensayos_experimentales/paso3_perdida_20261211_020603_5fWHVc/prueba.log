@@ -1,0 +1,4 @@
+NAV inactivo,esperando_orden,-
+NAV avanzar,ninguna,A
+NAV error,navegacion_o_docking_fallido,A
+OK: referencia ausente en docking; error informado y consigna autorizada cero sin llegada

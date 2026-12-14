@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/version_robot_sim_h03/robot_sim/probar_ros_manual.py", line 54, in <module>
+    if __name__=='__main__': main()
+  File "/home/royerbj/proyecto_ra/version_robot_sim_h03/robot_sim/probar_ros_manual.py", line 36, in main
+    assert 'error,no_implementada' in n.toma, 'falta estado de toma no implementada'
+AssertionError: falta estado de toma no implementada

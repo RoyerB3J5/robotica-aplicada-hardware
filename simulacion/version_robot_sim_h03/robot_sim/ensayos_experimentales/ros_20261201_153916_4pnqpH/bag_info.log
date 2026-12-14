@@ -1,0 +1,34 @@
+
+Files:             bag_0.db3
+Bag size:          1.8 MiB
+Storage id:        sqlite3
+Duration:          32.582924824s
+Start:             Dec  1 2026 15:39:17.311985516 (1796157557.311985516)
+End:               Dec  1 2026 15:39:49.894910340 (1796157589.894910340)
+Messages:          8035
+Topic information: Topic: /ra_sim/garra_estado | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/navegacion_estado | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/q4_estado | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/wheels_raw | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/scan | Type: sensor_msgs/msg/LaserScan | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/toma_estado | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/odom | Type: nav_msgs/msg/Odometry | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/q1_estado | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/autorizado/cmd_vel | Type: geometry_msgs/msg/Twist | Count: 606 | Serialization Format: cdr
+                   Topic: /ra_sim/tubo_pose | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/autorizado/toma_cmd | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /ra_sim/tubo_movimiento_estado | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/autorizado/garra_cmd | Type: std_msgs/msg/String | Count: 2 | Serialization Format: cdr
+                   Topic: /ra_sim/q3_estado | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/autorizado/parada | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /ra_sim/manual/cmd_vel | Type: geometry_msgs/msg/Twist | Count: 1004 | Serialization Format: cdr
+                   Topic: /ra_sim/mision_cmd | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /ra_sim/autorizado/tubo_movimiento_cmd | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /ra_sim/mision_estado | Type: std_msgs/msg/String | Count: 303 | Serialization Format: cdr
+                   Topic: /ra_sim/modo_estado | Type: std_msgs/msg/String | Count: 605 | Serialization Format: cdr
+                   Topic: /ra_sim/q2_estado | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/sim_time | Type: std_msgs/msg/String | Count: 393 | Serialization Format: cdr
+                   Topic: /ra_sim/navegacion_cmd | Type: std_msgs/msg/String | Count: 3 | Serialization Format: cdr
+                   Topic: /ra_sim/modo_cmd | Type: std_msgs/msg/String | Count: 6 | Serialization Format: cdr
+                   Topic: /ra_sim/auto/cmd_vel | Type: geometry_msgs/msg/Twist | Count: 393 | Serialization Format: cdr
+

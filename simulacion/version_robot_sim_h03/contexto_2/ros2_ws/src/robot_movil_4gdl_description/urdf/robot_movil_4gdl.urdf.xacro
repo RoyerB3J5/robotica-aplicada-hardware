@@ -1,0 +1,202 @@
+<?xml version="1.0"?>
+<!--
+  Robot movil 4WD (skid-steer) + brazo 4 GDL (RRRR) + pinza.
+  Parametros tomados de 0_comun/parametros_robot.m (todos ASUMIDOS: ajustar con el CAD).
+  Geometria con primitivas; para usar el CAD real, exporta mallas STL desde SolidWorks
+  y reemplaza <box>/<cylinder> por <mesh> (ver README).
+
+  Marcos:  base_footprint (centro del chasis proyectado al piso) -> base_link -> ...
+  Convencion de las articulaciones del brazo (igual que MATLAB):
+    q1 = giro de cintura (eje z)
+    q2 = angulo del eslabon 2 sobre la horizontal (positivo = sube)
+    q3, q4 = angulos relativos;  phi = q2+q3+q4 = cabeceo de la pinza
+  Por eso los ejes de cabeceo son (0 -1 0).
+-->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="robot_movil_4gdl">
+
+  <!-- ============================ PARAMETROS ============================ -->
+  <!-- Carro -->
+  <xacro:property name="C_L"    value="0.20"/>   <!-- largo chasis -->
+  <xacro:property name="C_W"    value="0.14"/>   <!-- ancho chasis -->
+  <xacro:property name="C_H"    value="0.12"/>   <!-- altura del techo -->
+  <xacro:property name="C_m"    value="1.00"/>   <!-- masa carro sin brazo ni ruedas -->
+  <xacro:property name="C_zcm"  value="0.05"/>   <!-- altura del CM -->
+  <xacro:property name="W_r"    value="0.03"/>   <!-- radio rueda -->
+  <xacro:property name="W_w"    value="0.025"/>  <!-- ancho rueda -->
+  <xacro:property name="W_m"    value="0.04"/>   <!-- masa rueda -->
+  <xacro:property name="W_B"    value="0.165"/>  <!-- separacion lateral entre ruedas -->
+  <xacro:property name="W_Lb"   value="0.14"/>   <!-- distancia entre ejes -->
+  <xacro:property name="W_tau"  value="0.10"/>   <!-- par max por rueda -->
+  <xacro:property name="W_vel"  value="12.0"/>   <!-- vel max de rueda rad/s -->
+  <!-- Brazo -->
+  <xacro:property name="A_d1"   value="0.04"/>
+  <xacro:property name="A_L2"   value="0.08"/>
+  <xacro:property name="A_L3"   value="0.08"/>
+  <xacro:property name="A_L4"   value="0.05"/>
+  <xacro:property name="A_m1"   value="0.08"/>   <!-- torreta -->
+  <xacro:property name="A_m2"   value="0.05"/>
+  <xacro:property name="A_m3"   value="0.04"/>
+  <xacro:property name="A_m4"   value="0.04"/>   <!-- eslabon 4 + pinza -->
+  <xacro:property name="A_rt"   value="0.030"/>  <!-- radio torreta -->
+  <xacro:property name="A_lw"   value="0.020"/>  <!-- seccion cuadrada de eslabones -->
+  <!-- Montaje del brazo sobre el techo del carro -->
+  <xacro:property name="M_x"    value="0.03"/>
+  <xacro:property name="M_y"    value="0.0"/>
+
+  <!-- ============================== MACROS ============================== -->
+  <xacro:macro name="box_inertial" params="m x y z ox oy oz">
+    <inertial>
+      <origin xyz="${ox} ${oy} ${oz}" rpy="0 0 0"/>
+      <mass value="${m}"/>
+      <inertia ixx="${m/12*(y*y+z*z)}" iyy="${m/12*(x*x+z*z)}" izz="${m/12*(x*x+y*y)}"
+               ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+  </xacro:macro>
+
+  <!-- Eslabon prismatico que se extiende en +x desde el origen de su marco -->
+  <xacro:macro name="eslabon" params="name L m color">
+    <link name="${name}">
+      <visual>
+        <origin xyz="${L/2} 0 0"/>
+        <geometry><box size="${L} ${A_lw} ${A_lw}"/></geometry>
+        <material name="${color}"/>
+      </visual>
+      <collision>
+        <origin xyz="${L/2} 0 0"/>
+        <geometry><box size="${L} ${A_lw} ${A_lw}"/></geometry>
+      </collision>
+      <xacro:box_inertial m="${m}" x="${L}" y="${A_lw}" z="${A_lw}" ox="${L/2}" oy="0" oz="0"/>
+    </link>
+  </xacro:macro>
+
+  <xacro:macro name="rueda" params="name x y">
+    <link name="${name}">
+      <visual>
+        <origin rpy="${pi/2} 0 0"/>
+        <geometry><cylinder radius="${W_r}" length="${W_w}"/></geometry>
+        <material name="negro"/>
+      </visual>
+      <collision>
+        <origin rpy="${pi/2} 0 0"/>
+        <geometry><cylinder radius="${W_r}" length="${W_w}"/></geometry>
+      </collision>
+      <inertial>
+        <mass value="${W_m}"/>
+        <!-- eje de giro = y del marco de la rueda -->
+        <inertia ixx="${W_m/12*(3*W_r*W_r+W_w*W_w)}" iyy="${W_m*W_r*W_r/2}"
+                 izz="${W_m/12*(3*W_r*W_r+W_w*W_w)}" ixy="0" ixz="0" iyz="0"/>
+      </inertial>
+    </link>
+    <joint name="${name}_joint" type="continuous">
+      <parent link="base_link"/>
+      <child link="${name}"/>
+      <origin xyz="${x} ${y} ${W_r}"/>
+      <axis xyz="0 1 0"/>
+      <limit effort="${W_tau}" velocity="${W_vel}"/>
+      <dynamics damping="0.001" friction="0.002"/>
+    </joint>
+  </xacro:macro>
+
+  <!-- ============================ MATERIALES ============================ -->
+  <material name="gris"><color rgba="0.55 0.58 0.62 1"/></material>
+  <material name="negro"><color rgba="0.08 0.08 0.08 1"/></material>
+  <material name="rojo"><color rgba="0.8 0.1 0.1 1"/></material>
+  <material name="azul"><color rgba="0.2 0.35 0.75 1"/></material>
+  <material name="verde"><color rgba="0.2 0.65 0.3 1"/></material>
+
+  <!-- ================================ CARRO ============================= -->
+  <link name="base_footprint"/>
+
+  <link name="base_link">
+    <!-- chasis: de z = W_r (sobre el eje de ruedas) hasta el techo C_H -->
+    <visual>
+      <origin xyz="0 0 ${(C_H+W_r)/2}"/>
+      <geometry><box size="${C_L} ${C_W} ${C_H-W_r}"/></geometry>
+      <material name="gris"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 ${(C_H+W_r)/2}"/>
+      <geometry><box size="${C_L} ${C_W} ${C_H-W_r}"/></geometry>
+    </collision>
+    <xacro:box_inertial m="${C_m}" x="${C_L}" y="${C_W}" z="${C_H-W_r}" ox="0" oy="0" oz="${C_zcm}"/>
+  </link>
+
+  <joint name="base_footprint_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0"/>
+  </joint>
+
+  <xacro:rueda name="rueda_fl" x="${ W_Lb/2}" y="${ W_B/2}"/>
+  <xacro:rueda name="rueda_fr" x="${ W_Lb/2}" y="${-W_B/2}"/>
+  <xacro:rueda name="rueda_rl" x="${-W_Lb/2}" y="${ W_B/2}"/>
+  <xacro:rueda name="rueda_rr" x="${-W_Lb/2}" y="${-W_B/2}"/>
+
+  <!-- ================================ BRAZO ============================= -->
+  <!-- Torreta (marco en la base del brazo, sobre el techo) -->
+  <link name="torreta">
+    <visual>
+      <origin xyz="0 0 ${A_d1/2}"/>
+      <geometry><cylinder radius="${A_rt}" length="${A_d1}"/></geometry>
+      <material name="azul"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 ${A_d1/2}"/>
+      <geometry><cylinder radius="${A_rt}" length="${A_d1}"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 ${A_d1/2}"/>
+      <mass value="${A_m1}"/>
+      <inertia ixx="${A_m1/12*(3*A_rt*A_rt+A_d1*A_d1)}" iyy="${A_m1/12*(3*A_rt*A_rt+A_d1*A_d1)}"
+               izz="${A_m1*A_rt*A_rt/2}" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+  </link>
+
+  <joint name="q1_cintura" type="revolute">
+    <parent link="base_link"/>
+    <child link="torreta"/>
+    <origin xyz="${M_x} ${M_y} ${C_H}"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="${-135*pi/180}" upper="${135*pi/180}" effort="0.50" velocity="3.0"/>
+    <dynamics damping="0.002"/>
+  </joint>
+
+  <xacro:eslabon name="eslabon2" L="${A_L2}" m="${A_m2}" color="rojo"/>
+  <joint name="q2_hombro" type="revolute">
+    <parent link="torreta"/>
+    <child link="eslabon2"/>
+    <origin xyz="0 0 ${A_d1}"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="0" upper="${pi}" effort="0.50" velocity="3.0"/>
+    <dynamics damping="0.002"/>
+  </joint>
+
+  <xacro:eslabon name="eslabon3" L="${A_L3}" m="${A_m3}" color="verde"/>
+  <joint name="q3_codo" type="revolute">
+    <parent link="eslabon2"/>
+    <child link="eslabon3"/>
+    <origin xyz="${A_L2} 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="${-150*pi/180}" upper="${150*pi/180}" effort="0.30" velocity="3.0"/>
+    <dynamics damping="0.002"/>
+  </joint>
+
+  <xacro:eslabon name="eslabon4_pinza" L="${A_L4}" m="${A_m4}" color="azul"/>
+  <joint name="q4_muneca" type="revolute">
+    <parent link="eslabon3"/>
+    <child link="eslabon4_pinza"/>
+    <origin xyz="${A_L3} 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="${-120*pi/180}" upper="${120*pi/180}" effort="0.20" velocity="3.0"/>
+    <dynamics damping="0.002"/>
+  </joint>
+
+  <!-- Punta de la pinza (TCP), para cinematica inversa / MoveIt -->
+  <link name="tcp"/>
+  <joint name="tcp_joint" type="fixed">
+    <parent link="eslabon4_pinza"/>
+    <child link="tcp"/>
+    <origin xyz="${A_L4} 0 0"/>
+  </joint>
+
+</robot>

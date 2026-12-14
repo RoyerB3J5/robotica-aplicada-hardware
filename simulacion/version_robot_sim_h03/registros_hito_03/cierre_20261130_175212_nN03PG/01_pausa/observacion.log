@@ -1,0 +1,24 @@
+0.04 modo_estado=DETENIDO,inicio
+0.07 mision_estado=INACTIVO,espera,ninguna
+12.69 garra_estado=1,detenida,libre,parada
+INICIO: tiempo=12.69 odom=(0.00013524331184536174, 1.0152550212278557e-05, 0.10149927857571081, 0.00010905285514085819, 9.483865843129123e-06, 0.000396838147321984) tubo=1796079149,121198300,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796079149,121198300,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+12.74 modo_estado=AUTO,ninguna
+12.77 mision_estado=PREPARACION,abrir,ninguna
+12.79 garra_estado=1,moviendo,libre,ninguna
+12.88 garra_estado=1,abierta,libre,ninguna
+12.97 mision_estado=PREPARACION,viaje,ninguna
+14.47 mision_estado=VIAJE_A,navegar,ninguna
+14.67 mision_estado=TOMA,aproximar,ninguna
+15.47 mision_estado=TOMA,cerrar,ninguna
+15.59 garra_estado=1,moviendo,libre,ninguna
+15.65 garra_estado=1,cerrada,sujeto,ninguna
+15.67 mision_estado=TOMA,retirar,ninguna
+16.57 mision_estado=VIAJE_B,navegar,ninguna
+ANTES_INTERRUPCION: tiempo=27.14 odom=(0.015231463697765877, 0.004551613838156975, 0.10147883969774789, -0.019047820597149538, -0.0002872976258213571, 0.009972521592381094) tubo=1796079166,833464328,0.041155042,0.193232740,0.143183841,0.999999995 garra=1796079166,833464328,1,cerrada,sujeto,ninguna mision=VIAJE_B,navegar,ninguna modo=AUTO,ninguna
+27.71 mision_estado=FALLO,bloqueado,navegacion_odometria_ausente
+27.72 modo_estado=DETENIDO,operador
+27.73 garra_estado=1,detenida,sujeto,parada
+27.77 modo_estado=DETENIDO,sin_reposo_telemetria_o_fuente
+27.81 mision_estado=FALLO,bloqueado,inicio_requiere_inactivo_auto_y_telemetria
+DETENIDO_SIN_REANUDAR: tiempo=32.72 odom=(0.01552904261441897, 0.001068410920125531, 0.10148517944647195, -0.0001130467771002766, -5.142554087455769e-05, -0.0001925007021373774) tubo=1796079172,421976766,0.041255514,0.189030027,0.141811396,0.999960642 garra=1796079172,421976766,1,detenida,sujeto,parada mision=FALLO,bloqueado,inicio_requiere_inactivo_auto_y_telemetria modo=DETENIDO,sin_reposo_telemetria_o_fuente
+OK pausa

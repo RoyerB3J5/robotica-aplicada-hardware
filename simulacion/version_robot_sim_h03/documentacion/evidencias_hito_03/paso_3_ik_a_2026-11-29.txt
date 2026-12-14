@@ -1,0 +1,29 @@
+Prueba integrada con CoppeliaSim Edu 4.7, escena A aislada, ROS_DOMAIN_ID=119
+Fecha: 2026-11-29
+Comando: bash verificar_pinza.sh A
+
+ESTADO lista,ninguna
+TOMA inactiva,ninguna
+OK telemetría completa
+OK apertura
+OK rechazo de toma fuera de rango
+OK reapertura tras toma fallida
+TOMA aproximando,ninguna
+TOMA descendiendo,ninguna
+TOMA listo,ninguna
+OK respuesta de preparación de toma
+OK aproximación y descenso IK alcanzados; objetivo dentro de límites
+TOMA cancelada,pinza_manual
+OK toma confirmada
+OK estado y posición del tubo disponibles
+ESTADO elevando,ninguna
+ESTADO viaje,ninguna
+OK elevación coordinada
+OK avance con tubo sujeto
+OK parada después del avance
+OK tubo acompaña a la base y sigue vertical
+ESTADO lista,ninguna
+OK liberación fuera de zona reportada
+
+Resultado: PASS (código 0). El ensayo incluye rechazo de una toma inválida, preparación IK, sujeción por evento, elevación, movimiento local con el tubo vertical y rechazo de liberación fuera de zona. El estado `cancelada,pinza_manual` corresponde a invalidar el objetivo de posicionamiento al comenzar el cierre manual; la toma se confirmó después como `cerrada/sujeto`.
+Alcance: escena virtual aislada; no demuestra transporte A→B, geometría física ni contacto/fuerza real. La validación visual en la sesión interactiva queda pendiente.

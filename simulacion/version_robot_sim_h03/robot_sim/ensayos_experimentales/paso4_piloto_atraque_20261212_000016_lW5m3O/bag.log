@@ -1,0 +1,11 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797051616.878064720] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797051616.881664465] [rosbag2_storage]: Opened database '/home/royerbj/proyecto_ra/version_robot_sim_h03/robot_sim/ensayos_experimentales/paso4_piloto_atraque_20261212_000016_lW5m3O/bag/bag_0.db3' for READ_WRITE.
+[INFO] [1797051616.887292899] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797051616.887320287] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1797051616.887980652] [rosbag2_recorder]: Recording...
+[INFO] [1797051617.091748166] [rosbag2_recorder]: Subscribed to topic '/ra_sim/autorizado/cmd_vel'
+[INFO] [1797051617.093395749] [rosbag2_recorder]: Subscribed to topic '/ra_sim/modo_estado'
+[INFO] [1797051617.094397136] [rosbag2_recorder]: Subscribed to topic '/ra_sim/navegacion_cmd'
+[INFO] [1797051650.273861014] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1797051650.274610127] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1797051650.274749300] [rosbag2_recorder]: Recording stopped

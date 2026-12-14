@@ -1,0 +1,3 @@
+condicion=atraque
+ROS_DOMAIN_ID=174
+semilla_lua=7

@@ -1,0 +1,21 @@
+Hito 03 · Paso 4 · Verificación automatizada final
+Fecha: 2026-11-29
+Comando: bash ros2_ws/src/brazo_4gdl_coppelia/hito_04/verificar_navegacion.sh
+Entorno: ROS_DOMAIN_ID=119, CoppeliaSim aislado bajo Xvfb, escena H03.
+
+Resultado:
+OK sintaxis Python y Bash.
+OK parada manual; no se reanudó sola.
+OK orden inválida detiene y enclava la navegación; base físicamente detenida.
+OK pérdida de odometría detiene y exige orden explícita.
+OK orden explícita rearma la navegación.
+OK brazo estable en postura de viaje.
+OK preparación de toma concluida.
+OK tubo sujeto por la pinza.
+OK tubo elevado en postura de viaje.
+OK tubo elevado y vertical.
+OK parada B con tubo sujeto: x=0.000 m, y=-0.645 m, yaw=1.5°;
+   error=5.0 mm/1.5°; factor de simulación=3.183.
+OK traslado A→B con tubo sujeto y vertical.
+
+Alcance de la evidencia: valida estados y datos de la simulación aislada. No demuestra ausencia visual de colisiones, geometría final, percepción LiDAR ni funcionamiento físico.

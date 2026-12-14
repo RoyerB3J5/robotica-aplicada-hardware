@@ -1,0 +1,25 @@
+This plugin does not support propagateSizeHints()
+OK: datos frescos de odometría, ruedas y cintura
+OK: JointState real de cintura y ruedas
+This plugin does not support propagateSizeHints()
+OK: base inicialmente detenida
+OK: cintura sigue consigna +0,35 rad
+cintura medida y consigna: [0.305631551, 0.20818775, 0.35]
+OK: base detenida y brazo estabilizado tras cintura
+OK: cintura retorna a cero
+OK: cintura estabilizada
+OK: avance sostenido
+OK: cintura deshabilitada durante avance
+OK: Coppelia rechaza cintura con base en movimiento
+OK: parada al soltar avance
+OK: retroceso sostenido
+OK: parada al soltar retroceso
+OK: avance antes de pérdida de foco
+OK: parada al perder foco
+OK: avance antes de desconexión
+OK: pérdida de telemetría detectada
+OK: mando cancelado al perder conexión
+This plugin does not support propagateSizeHints()
+OK: telemetría restaurada
+This plugin does not support propagateSizeHints()
+OK: no reanuda movimiento tras reconexión

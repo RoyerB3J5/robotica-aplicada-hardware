@@ -1,0 +1,15 @@
+FASE INACTIVO,espera,ninguna
+FASE PREPARACION,abrir,ninguna
+FASE PREPARACION,viaje,ninguna
+FASE VIAJE_A,navegar,ninguna
+FASE TOMA,aproximar,ninguna
+FASE TOMA,cerrar,ninguna
+FASE TOMA,retirar,ninguna
+FASE VIAJE_B,navegar,ninguna
+FASE ENTREGA,bajar,ninguna
+FASE ENTREGA,abrir,ninguna
+FASE FALLO,bloqueado,fallo_colocacion_fuera_tolerancia_xy_2.040mm_z_+0.000mm_ang_0.009grados,ninguna,ninguna
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/version_robot_sim_h03/robot_sim/probar_panel_mision.py", line 33, in <module>
+    assert ros.mission[:2]==('FINALIZADO','entregado'),f'fallo: {ros.mission}'
+AssertionError: fallo: ('FALLO', 'bloqueado', 'fallo_colocacion_fuera_tolerancia_xy_2.040mm_z_+0.000mm_ang_0.009grados,ninguna,ninguna')

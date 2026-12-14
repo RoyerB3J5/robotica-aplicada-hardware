@@ -1,0 +1,5 @@
+condicion=atraque
+monitor=0
+ROS_DOMAIN_ID=175
+semilla_lua=7
+fecha=2026-12-12T00:09:19-05:00

@@ -1,0 +1,23 @@
+[INFO] [1796078354.225762425] [rosbag2_storage]: Opened database '/home/royerbj/proyecto_ra/registros_hito_03/cierre_20261130_173836_wydomK/01_pausa/bag/bag_0.db3' for READ_ONLY.
+/ra_sim/auto/cmd_vel 679
+/ra_sim/autorizado/cmd_vel 681
+/ra_sim/autorizado/parada 2
+/ra_sim/garra_estado 888
+/ra_sim/mision_cmd 2
+/ra_sim/mision_estado 341
+/ra_sim/modo_cmd 6
+/ra_sim/modo_estado 678
+/ra_sim/navegacion_cmd 1
+/ra_sim/navegacion_estado 678
+/ra_sim/odom 888
+/ra_sim/q1_estado 888
+/ra_sim/q2_estado 888
+/ra_sim/q3_estado 888
+/ra_sim/q4_estado 888
+/ra_sim/scan 888
+/ra_sim/sim_time 888
+/ra_sim/toma_estado 888
+/ra_sim/tubo_movimiento_estado 888
+/ra_sim/tubo_pose 888
+/ra_sim/wheels_raw 888
+OK bag cerrado y legible

@@ -1,0 +1,33 @@
+[INFO] [1796100936.821041516] [rosbag2_storage]: Opened database '/tmp/ra_validacion_toma/cierre_20261130_235355_90EdXo/01_normal/bag/bag_0.db3' for READ_ONLY.
+/ra_sim/auto/cmd_vel 1855
+/ra_sim/auto/garra_cmd 1
+/ra_sim/auto/q1_cmd 1
+/ra_sim/auto/q2_cmd 1
+/ra_sim/auto/q3_cmd 1
+/ra_sim/auto/q4_cmd 1
+/ra_sim/autorizado/cmd_vel 1856
+/ra_sim/autorizado/garra_cmd 1
+/ra_sim/autorizado/parada 3
+/ra_sim/autorizado/q1_cmd 1
+/ra_sim/autorizado/q2_cmd 1
+/ra_sim/autorizado/q3_cmd 1
+/ra_sim/autorizado/q4_cmd 1
+/ra_sim/garra_estado 4219
+/ra_sim/mision_cmd 2
+/ra_sim/mision_estado 927
+/ra_sim/modo_cmd 4
+/ra_sim/modo_estado 1853
+/ra_sim/navegacion_cmd 3
+/ra_sim/navegacion_estado 1852
+/ra_sim/odom 4219
+/ra_sim/q1_estado 4219
+/ra_sim/q2_estado 4219
+/ra_sim/q3_estado 4219
+/ra_sim/q4_estado 4219
+/ra_sim/scan 4218
+/ra_sim/sim_time 4219
+/ra_sim/toma_estado 4219
+/ra_sim/tubo_movimiento_estado 4219
+/ra_sim/tubo_pose 4219
+/ra_sim/wheels_raw 4219
+OK bag cerrado y legible

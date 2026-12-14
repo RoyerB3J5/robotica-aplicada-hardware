@@ -1,0 +1,5 @@
+FASE INACTIVO,espera,ninguna
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/version_robot_sim_h03/robot_sim/probar_mision_ros.py", line 31, in <module>
+    assert n.mode.startswith('AUTO,'), 'no acepto AUTO: '+n.mode
+AssertionError: no acepto AUTO: DETENIDO,sin_reposo_telemetria_o_fuente

@@ -1,0 +1,5 @@
+# Firmware de integración en preparación
+
+Esta variante reúne el diagnóstico 0.2.0 y los encabezados matemáticos de PI y conversión angular a pulsos. Los encabezados se incluyen para facilitar la futura integración, pero el sketch **no instancia ni ejecuta los PI, no acepta consignas, no configura PWM y no gobierna el PCA9685**. Mantiene el comportamiento previsto de diagnóstico. No ha sido compilado con el perfil físico de placa ni probado en ella; para las pruebas ya realizadas conservar el sketch de `../firmware/esp32_diagnostico/`.
+
+Trabajo pendiente para quien continúe: acordar protocolo de actuación y seguridad; verificar el pinout y drivers en el montaje; calibrar encoders y configurar cuatro PI; gestionar dirección compartida, inversiones y saturación; configurar y validar PCA9685, canales, límites, aceleración y posición inicial de cada servo; definir fallo, parada, rearme y retención física; integrar con ROS, probar por separado y después en conjunto. No interpretar la inclusión de cabeceras como control integrado o validado.

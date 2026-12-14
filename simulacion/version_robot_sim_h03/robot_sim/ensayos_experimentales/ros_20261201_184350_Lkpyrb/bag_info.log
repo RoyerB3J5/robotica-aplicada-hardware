@@ -1,0 +1,33 @@
+
+Files:             bag_0.db3
+Bag size:          199.8 KiB
+Storage id:        sqlite3
+Duration:          9.471192755s
+Start:             Dec  1 2026 18:43:52.533036851 (1796168632.533036851)
+End:               Dec  1 2026 18:44:02.004229606 (1796168642.004229606)
+Messages:          1149
+Topic information: Topic: /ra_sim/planta_guardia_estado | Type: std_msgs/msg/String | Count: 19 | Serialization Format: cdr
+                   Topic: /ra_sim/tubo_movimiento_estado | Type: std_msgs/msg/String | Count: 18 | Serialization Format: cdr
+                   Topic: /ra_sim/odom | Type: nav_msgs/msg/Odometry | Count: 18 | Serialization Format: cdr
+                   Topic: /ra_sim/q2_estado | Type: std_msgs/msg/String | Count: 18 | Serialization Format: cdr
+                   Topic: /ra_sim/sim_time | Type: std_msgs/msg/String | Count: 19 | Serialization Format: cdr
+                   Topic: /ra_sim/toma_estado | Type: std_msgs/msg/String | Count: 18 | Serialization Format: cdr
+                   Topic: /joint_states | Type: sensor_msgs/msg/JointState | Count: 19 | Serialization Format: cdr
+                   Topic: /ra_sim/q1_estado | Type: std_msgs/msg/String | Count: 18 | Serialization Format: cdr
+                   Topic: /ra_sim/autorizado/cmd_vel | Type: geometry_msgs/msg/Twist | Count: 191 | Serialization Format: cdr
+                   Topic: /ra_sim/tubo_pose | Type: std_msgs/msg/String | Count: 18 | Serialization Format: cdr
+                   Topic: /ra_sim/autorizado/toma_cmd | Type: std_msgs/msg/String | Count: 0 | Serialization Format: cdr
+                   Topic: /ra_sim/autorizado/garra_cmd | Type: std_msgs/msg/String | Count: 0 | Serialization Format: cdr
+                   Topic: /ra_sim/q3_estado | Type: std_msgs/msg/String | Count: 18 | Serialization Format: cdr
+                   Topic: /ra_sim/autorizado/parada | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /ra_sim/manual/cmd_vel | Type: geometry_msgs/msg/Twist | Count: 469 | Serialization Format: cdr
+                   Topic: /ra_sim/scan | Type: sensor_msgs/msg/LaserScan | Count: 18 | Serialization Format: cdr
+                   Topic: /ra_sim/wheels_raw | Type: std_msgs/msg/String | Count: 18 | Serialization Format: cdr
+                   Topic: /ra_sim/q4_estado | Type: std_msgs/msg/String | Count: 18 | Serialization Format: cdr
+                   Topic: /ra_sim/autorizado/tubo_movimiento_cmd | Type: std_msgs/msg/String | Count: 0 | Serialization Format: cdr
+                   Topic: /ra_sim/modo_estado | Type: std_msgs/msg/String | Count: 190 | Serialization Format: cdr
+                   Topic: /ra_sim/auto/cmd_vel | Type: geometry_msgs/msg/Twist | Count: 19 | Serialization Format: cdr
+                   Topic: /ra_sim/modo_cmd | Type: std_msgs/msg/String | Count: 5 | Serialization Format: cdr
+                   Topic: /ra_sim/navegacion_estado | Type: std_msgs/msg/String | Count: 19 | Serialization Format: cdr
+                   Topic: /ra_sim/garra_estado | Type: std_msgs/msg/String | Count: 18 | Serialization Format: cdr
+

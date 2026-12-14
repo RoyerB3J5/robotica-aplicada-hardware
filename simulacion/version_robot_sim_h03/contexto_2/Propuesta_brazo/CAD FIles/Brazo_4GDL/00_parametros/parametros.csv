@@ -1,0 +1,61 @@
+nombre,valor,unidad,comentario
+servo_L,40,mm,Largo del cuerpo del servo (medido en Servo.f3d)
+servo_W,20,mm,Ancho del cuerpo del servo
+servo_H,41,mm,Alto de la carcasa desde la base hasta la cara superior
+servo_H_eje,46,mm,Alto hasta la punta del eje de salida
+servo_eje_x,10,mm,Distancia del eje de salida al extremo del cuerpo
+servo_eje_d,6,mm,Diametro envolvente del estriado de salida (estriado de y=42 a y=46)
+servo_ala_L,54,mm,Largo total entre extremos de las orejas
+servo_ala_z,29,mm,Altura de la cara inferior de las orejas desde la base (medido por el usuario; Servo.f3d dice 27)
+servo_ala_t,2.5,mm,Espesor de las orejas (y 29 a 31.5)
+servo_agujero_sep_L,47,mm,Separacion de agujeros de oreja a lo largo
+servo_agujero_sep_W,10,mm,Separacion de agujeros de oreja a lo ancho
+servo_cable,7,mm,El prensacables sobresale 7 mm por el extremo del eje (y 2.5 a 7.5) -> ranura en la caja
+servo_par,1.8,N*m,Par del servo (nombre del archivo Servo 1.8Nm; confirmar)
+servo_masa,60,g,Masa supuesta del servo
+transmision,directa,,Acople directo tipo E14 (Servo Plate + Servo Arm). Sin engranajes
+sensor,potenciometro coaxial,,J2..J4: pot en la caja bajo el servo + brazo del potenciometro (abrazadera) en el yugo; J1 sin pot
+pot_modelo,Potencimetro_1.f3d,,Rotativo 16 mm: cuerpo d17 x 8.5 mm detras de la cara; buje M7 x 6.3; eje d6 moleteado que sobresale 12.2; pestana antirrotacion 0.9x2 a r8.0 (agujero d3 en el panel); terminales radiales en placa de 15 mm; tuerca M7 de 2 mm; panel 2 mm
+pot_masa,9.4,g,Masa del modelo Potencimetro_1.f3d (todo acero; conservador)
+pot_cara_y,-9.0,mm,Cara de montaje del pot en el marco del servo (eje del servo en x=10 z=-10)
+buje_giro,25 / 19,mm,Buje impreso de giro del yugo alrededor del alojamiento del pot (DE/DI); la carga no pasa por el eje del pot
+cubo_abrazadera,d16 x 8,mm,Cubo del brazo del pot: agujero d6.1 + ranura 1 mm + M3x10 con tuerca atrapada
+holg,0.3,mm,Holgura caja-servo por lado
+caja_pared_x,4.8,mm,Pared lateral de la caja del servo
+caja_piso,3,mm,Piso de la caja de la base (J1); en J2..J4 el fondo es el panel del pot (y=-11.0)
+caja_largo,60,mm,Caja de z=-50 a z=10 (marco del servo)
+tapa_caja,y 29 a 46,mm,Tapa (como Joint Box Lid del E14): encierra el servo; aprisiona las orejas con los 4 M3x16; hueco d22 para el acople
+acople_d,20,mm,Disco del acople sobre el estriado
+acople_t,4,mm,Espesor del acople (y 44.3 a 48.3)
+acople_estriado_d,6.0,mm,Agujero del estriado (ajuste a presion; probar 5.8-6.1 segun impresora)
+acople_pcd,14,mm,Circulo de 4 tornillos M3x6 (rosca d2.5 en el acople; paso d3.4 y cabeza d6.2x3 en yugo/tornamesa)
+yugo_r,16,mm,Radio del extremo del yugo en U
+yugo_placa_servo_t,5,mm,Placa del lado servo (atornillada al acople)
+yugo_placa_pivote_t,7,mm,Placa del lado potenciometro (y -18.5 a -11.5) + cubo-abrazadera hasta y=-26.5
+yugo_travesano_t,6,mm,Travesano del yugo (base de la caja siguiente)
+patron_caja,(+-11.5; 2) (+-11.5; 11),mm,Patron 4xM3 (e; a) caja/travesano/tornamesa/garra
+L1,110,mm,Longitud eje J2-eje J3 (hombro-codo)
+L2,100,mm,Longitud eje J3-eje J4 (codo-muneca)
+L3,60,mm,Longitud eje J4-cara de montaje de la garra
+d1,100.6,mm,Altura del eje del hombro (J2) sobre la cara inferior de la placa base
+lim_J2,110,deg,+-110 (a 120 el yugo choca con la tornamesa; verificado con interferencias)
+lim_J3,135,deg,+-135 (sin interferencias)
+lim_J4,135,deg,+-135 (sin interferencias)
+base_lado,130,mm,Placa base cuadrada (crecio para el rodamiento J0)
+base_patron,110,mm,Patron 4xM3 de la placa base al carro
+rodamiento_J0,bolas 6 mm x 50,,Rodamiento de bolas de la cintura (estilo Base Joint E14): pista interior en la falda de la tornamesa; exterior partida (base + anillo superior con 6 M3)
+rod_circulo_d,99,mm,Diametro del circulo de bolas
+rod_ranura,V 90 deg,,Fondo plano a rp+-3.3; labios a rp+-1.8; holgura 0.15 normal al flanco; contacto a 45 deg (4 puntos)
+rod_plano,9,mm,Plano de bolas 9 mm debajo de la cara inferior de la tornamesa
+base_carcasa_d,111.6,mm,Diametro exterior de la carcasa/pista exterior (orejas de tornillos hasta r 64)
+tornamesa_d,95.4,mm,Tornamesa con falda (pista interior); falda DI 87.2
+garra_servo,MG90S,,Servo de la garra
+garra_engranajes,m=1 z=20,,Engranajes rectos evolventes 20 deg; distancia entre centros 20.1
+garra_apertura_max,~70,mm,Con +-40 deg por dedo
+carga_g,150,g,Carga util en la punta de la garra
+par_J2,1.03,N*m,Par estatico brazo horizontal + carga 150 g (FS = 1.75)
+par_J3,0.54,N*m,Idem (FS = 3.3)
+par_J4,0.22,N*m,Idem (FS = 8)
+FS_min,1.5,,Factor de seguridad minimo de par
+densidad_pla,1.24,g/cm3,Densidad del PLA
+relleno_ef,0.55,,Fraccion de solido efectiva (paredes + infill ~25%)

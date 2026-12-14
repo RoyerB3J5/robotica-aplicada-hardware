@@ -1,0 +1,4 @@
+NAV inactivo,esperando_orden,-
+NAV avanzar,ninguna,A
+NAV llegado,odometria_llegada,A
+RESULTADO llegado,odometria_llegada,A

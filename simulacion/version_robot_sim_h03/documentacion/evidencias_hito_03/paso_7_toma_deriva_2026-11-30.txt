@@ -1,0 +1,25 @@
+0.04 modo_estado=DETENIDO,inicio
+0.06 mision_estado=INACTIVO,espera,ninguna
+11.82 garra_estado=1,detenida,libre,parada
+INICIO: tiempo=11.82 odom=(3.0065909962767122e-05, -7.454855684168663e-06, 0.1014003860602056, 0.000602444819529314, -0.00014996178269044368, 0.00044162177955187033) tubo=1796100978,930928583,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796100978,930928583,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+DERIVA_REPRODUCIDA: tiempo=89.18 odom=(0.04500673768989406, 0.0029935520838011093, 0.10149900280825067, 0.0002185997319842289, 6.412323588684864e-05, -0.00023339827889845682) tubo=1796101064,279390696,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796101064,279390696,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+89.20 modo_estado=AUTO,ninguna
+89.27 mision_estado=INACTIVO,espera,inicio_requiere_inactivo_auto_y_telemetria
+90.27 mision_estado=PREPARACION,abrir,ninguna
+90.29 garra_estado=1,moviendo,libre,ninguna
+90.38 garra_estado=1,abierta,libre,ninguna
+90.47 mision_estado=PREPARACION,viaje,ninguna
+92.07 mision_estado=VIAJE_A,navegar,ninguna
+94.67 mision_estado=TOMA,aproximar,ninguna
+97.57 mision_estado=TOMA,cerrar,ninguna
+97.70 garra_estado=1,moviendo,libre,ninguna
+97.79 garra_estado=1,cerrada,sujeto,ninguna
+97.87 mision_estado=TOMA,retirar,ninguna
+98.87 mision_estado=VIAJE_B,navegar,ninguna
+120.24 garra_estado=1,detenida,sujeto,parada
+120.42 mision_estado=FALLO,bloqueado,navegacion_tubo_sujeto_pinza_no_cerrada
+FINAL: tiempo=120.42 odom=(-0.043927125310506174, -0.3757404111995545, 0.10148417092483128, -2.9732025867722833e-05, 7.641179831002686e-05, 0.0015641018322173322) tubo=1796101098,167695569,-0.072753599,-0.563378618,0.137523810,0.999948505 garra=1796101098,167695569,1,detenida,sujeto,parada mision=FALLO,bloqueado,navegacion_tubo_sujeto_pinza_no_cerrada modo=AUTO,ninguna
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/ros2_ws/src/brazo_4gdl_coppelia/hito_07/observar.py", line 78, in <module>
+    if node.phase() != 'FINALIZADO' or node.values['garra_estado'].split(',')[4] != 'entregado': raise RuntimeError('misión sin entrega confirmada')
+RuntimeError: misión sin entrega confirmada

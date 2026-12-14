@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>mmp_husky_description</name>
+  <version>1.0.0</version>
+  <description>
+    UR5e arm + Robotiq 2F-140 gripper description for the MYBOTSHOP Husky
+    Mobile Manipulator (flagship configuration) -- an excerpt of the
+    manipulator subtree from MYBOTSHOP's hsky_description package, re-packaged
+    standalone for browser/RViz use. See README.md for scope and licensing.
+  </description>
+  <author email="support@mybotshop.de">Salman Omar Sohail</author>
+  <maintainer email="support@mybotshop.de">MYBOTSHOP GmbH</maintainer>
+  <license>BSD</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>urdf</depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

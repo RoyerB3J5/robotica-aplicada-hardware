@@ -1,0 +1,23 @@
+0.05 modo_estado=DETENIDO,inicio
+0.11 mision_estado=INACTIVO,espera,ninguna
+24.62 garra_estado=1,detenida,libre,parada
+INICIO: tiempo=24.62 odom=(3.6066898836560496e-05, 1.6233918640573294e-06, 0.10140029986520424, 0.00072309912237103, 3.1690649841933435e-05, 0.00035794750628760874) tubo=1796147691,525794405,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796147691,525794405,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+DERIVA_REPRODUCIDA: tiempo=153.27 odom=(0.045009629371505495, 0.001786770867078049, 0.10149905303149027, 0.0002718870928323335, 9.497416741172449e-05, 0.0024865866155177434) tubo=1796147830,60021766,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796147830,60021766,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+153.29 modo_estado=AUTO,ninguna
+153.32 mision_estado=PREPARACION,abrir,ninguna
+153.35 garra_estado=1,moviendo,libre,ninguna
+153.49 garra_estado=1,abierta,libre,ninguna
+153.52 mision_estado=PREPARACION,viaje,ninguna
+155.92 mision_estado=VIAJE_A,navegar,ninguna
+158.52 mision_estado=TOMA,aproximar,ninguna
+163.52 mision_estado=TOMA,cerrar,ninguna
+163.64 garra_estado=1,moviendo,libre,ninguna
+163.79 garra_estado=1,cerrada,sujeto,ninguna
+163.82 mision_estado=TOMA,retirar,ninguna
+165.42 mision_estado=VIAJE_B,navegar,ninguna
+285.64 mision_estado=FALLO,bloqueado,navegacion_timeout_recorrido
+FINAL: tiempo=285.64 odom=(-0.06110849516609582, -0.6918105581776276, 0.10148100684931734, 0.0003948760254219666, 0.0009376789142775045, -0.004230958630813429) tubo=1796147972,697001626,0.130468871,-0.685917505,0.138907046,0.999999046 garra=1796147972,697001626,1,cerrada,sujeto,ninguna mision=FALLO,bloqueado,navegacion_timeout_recorrido modo=AUTO,ninguna
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/ros2_ws/src/brazo_4gdl_coppelia/hito_07/observar.py", line 78, in <module>
+    if node.phase() != 'FINALIZADO' or node.values['garra_estado'].split(',')[4] != 'entregado': raise RuntimeError('misión sin entrega confirmada')
+RuntimeError: misión sin entrega confirmada

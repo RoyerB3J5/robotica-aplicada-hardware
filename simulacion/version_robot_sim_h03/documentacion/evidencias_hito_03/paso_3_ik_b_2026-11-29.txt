@@ -1,0 +1,32 @@
+Prueba integrada con CoppeliaSim Edu 4.7, escena inicializada en B, ROS_DOMAIN_ID=119
+Fecha: 2026-11-29
+Comando: bash verificar_pinza.sh B
+
+ESTADO lista,ninguna
+TOMA inactiva,ninguna
+OK telemetría completa
+OK apertura
+OK rechazo de toma fuera de rango
+OK reapertura tras toma fallida
+TOMA aproximando,ninguna
+TOMA descendiendo,ninguna
+TOMA listo,ninguna
+OK respuesta de preparación de toma
+OK aproximación y descenso IK alcanzados; objetivo dentro de límites
+TOMA cancelada,pinza_manual
+OK toma confirmada
+OK estado y posición del tubo disponibles
+ESTADO elevando,ninguna
+ESTADO viaje,ninguna
+OK elevación coordinada
+OK avance con tubo sujeto
+OK parada después del avance
+OK tubo acompaña a la base y sigue vertical
+ESTADO bajando,ninguna
+ESTADO toma,ninguna
+OK descenso coordinado
+ESTADO lista,ninguna
+OK entrega en B confirmada
+
+Resultado: PASS (código 0). El ensayo incluye preparación IK, sujeción por evento, elevación, movimiento local con el tubo vertical, descenso y confirmación `entregado` en B.
+Alcance: B se coloca al iniciar la escena; no demuestra el transporte A→B. Es una prueba virtual aislada y no valida geometría/contacto físico. La revisión visual en la sesión interactiva queda pendiente.

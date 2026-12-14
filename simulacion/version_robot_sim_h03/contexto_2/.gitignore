@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------------
+# Recursos de terceros (E14 "Cheap DIY Robot Arm") y copias duplicadas.
+# No van al repo: pesan ~150 MB y no son nuestros. Guardarlos en el Drive del
+# equipo (enlace en GUIA_EQUIPO.md).
+# ---------------------------------------------------------------------------
+**/Episode+628+Resources.zip
+**/Joint Test v10.f3d
+**/CheapDIYRobotArm-E14Presents.step
+**/Individual STL Files/
+/CheapRobotArm_FinalCode/
+/CheapRobotArm_SingleJointRecordingTest/
+Propuesta_brazo/mmp_husky_description.zip
+
+# OJO: "CAD FIles/Servo.f3d", "CAD FIles/Potencimetro_1.f3d" y "CAD FIles/_XRef_/"
+# SI van al repo: generar_brazo_4gdl.py los importa.
+
+# ---------------------------------------------------------------------------
+# Evidencias de pruebas (fotos, videos): van al Drive, no al repo.
+# Solo se sube el README de la carpeta.
+# ---------------------------------------------------------------------------
+pruebas/evidencias/*
+!pruebas/evidencias/README.md
+
+# ---------------------------------------------------------------------------
+# Temporales
+# ---------------------------------------------------------------------------
+# MATLAB
+*.asv
+*.mex*
+slprj/
+# Python
+__pycache__/
+*.pyc
+# SolidWorks / Office (archivos de bloqueo)
+~$*
+*.SLDBAK
+# Fusion / respaldos
+*.bak
+*.tmp
+# Slicer
+*.gcode
+*.bgcode
+# ROS 2
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+# Configuración local de Claude Code
+.claude/settings.local.json

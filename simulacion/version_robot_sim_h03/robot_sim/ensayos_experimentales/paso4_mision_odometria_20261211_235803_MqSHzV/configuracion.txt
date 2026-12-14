@@ -1,0 +1,4 @@
+condicion=odometria
+ROS_DOMAIN_ID=175
+semilla_lua=7
+fecha=2026-12-11T23:58:03-05:00

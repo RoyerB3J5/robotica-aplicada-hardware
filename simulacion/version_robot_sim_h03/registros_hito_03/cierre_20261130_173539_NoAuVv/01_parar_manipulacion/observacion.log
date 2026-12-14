@@ -1,0 +1,21 @@
+0.01 modo_estado=DETENIDO,inicio
+0.01 mision_estado=INACTIVO,espera,ninguna
+11.53 garra_estado=1,detenida,libre,parada
+INICIO: tiempo=11.53 odom=(3.145137848769184e-05, -4.94755798079985e-06, 0.10140032183463624, 0.00063021784365378, -9.970662235019561e-05, 0.0006054482661623803) tubo=1796078158,959875035,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796078158,959875035,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+11.54 modo_estado=DETENIDO,sin_reposo_telemetria_o_fuente
+13.04 modo_estado=AUTO,ninguna
+13.14 mision_estado=PREPARACION,abrir,ninguna
+13.15 garra_estado=1,moviendo,libre,ninguna
+13.30 garra_estado=1,abierta,libre,ninguna
+13.34 mision_estado=PREPARACION,viaje,ninguna
+14.94 mision_estado=VIAJE_A,navegar,ninguna
+15.14 mision_estado=TOMA,aproximar,ninguna
+ANTES_INTERRUPCION: tiempo=15.26 odom=(0.00030029139177939165, -3.9479588023474476e-05, 0.10148353230088522, 3.6889988142120177e-05, -4.851917598577822e-06, 7.664730732938721e-05) tubo=1796078162,690735808,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796078162,690735808,1,abierta,libre,ninguna mision=TOMA,aproximar,ninguna modo=AUTO,ninguna
+15.27 garra_estado=1,detenida,libre,parada
+15.29 modo_estado=DETENIDO,operador
+15.34 mision_estado=DETENIDO,bloqueado,operador
+15.39 modo_estado=AUTO,ninguna
+15.44 mision_estado=DETENIDO,bloqueado,inicio_requiere_inactivo_auto_y_telemetria
+20.39 modo_estado=DETENIDO,operador
+DETENIDO_SIN_REANUDAR: tiempo=20.39 odom=(0.001158311990033698, -0.0009206178763968136, 0.10148339246533142, -9.898884596901918e-05, 0.0002805951179602179, 0.001499571860798071) tubo=1796078167,807243588,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796078167,807243588,1,detenida,libre,parada mision=DETENIDO,bloqueado,inicio_requiere_inactivo_auto_y_telemetria modo=DETENIDO,operador
+OK parar_manipulacion

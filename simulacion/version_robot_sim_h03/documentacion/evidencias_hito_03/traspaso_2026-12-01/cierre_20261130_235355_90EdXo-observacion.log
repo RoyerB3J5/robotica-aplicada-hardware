@@ -1,0 +1,17 @@
+0.01 modo_estado=DETENIDO,inicio
+0.10 mision_estado=INACTIVO,espera,ninguna
+10.85 garra_estado=1,detenida,libre,parada
+INICIO: tiempo=10.85 odom=(2.4431946653891578e-05, -1.9228955966823595e-06, 0.10140042216225247, 0.0004897426795666019, -3.9300436715603736e-05, 0.00028581503367007) tubo=1796100850,558137933,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796100850,558137933,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+DERIVA_REPRODUCIDA: tiempo=85.90 odom=(0.04500938819158898, 0.005129553861224453, 0.10149901248599805, 0.00039387773647334525, -0.0001798335040450385, 0.00024783144155553075) tubo=1796100933,611798318,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796100933,611798318,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+85.95 modo_estado=AUTO,ninguna
+85.99 mision_estado=PREPARACION,abrir,ninguna
+86.01 garra_estado=1,moviendo,libre,ninguna
+86.14 garra_estado=1,abierta,libre,ninguna
+86.19 mision_estado=PREPARACION,viaje,ninguna
+88.19 mision_estado=VIAJE_A,navegar,ninguna
+88.39 mision_estado=FALLO,bloqueado,navegacion_inicio_fuera_del_corredor_nominal_A_B
+FINAL: tiempo=88.39 odom=(0.045519446268753955, 0.00513712390384818, 0.10148345321040704, 0.00015616204791855687, 7.919145055703411e-05, 0.0001497097860822041) tubo=1796100936,105847354,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796100936,80505034,1,abierta,libre,ninguna mision=FALLO,bloqueado,navegacion_inicio_fuera_del_corredor_nominal_A_B modo=AUTO,ninguna
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/ros2_ws/src/brazo_4gdl_coppelia/hito_07/observar.py", line 78, in <module>
+    if node.phase() != 'FINALIZADO' or node.values['garra_estado'].split(',')[4] != 'entregado': raise RuntimeError('misión sin entrega confirmada')
+RuntimeError: misión sin entrega confirmada

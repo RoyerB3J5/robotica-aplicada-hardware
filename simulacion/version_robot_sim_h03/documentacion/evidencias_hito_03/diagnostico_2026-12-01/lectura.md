@@ -1,0 +1,11 @@
+# Diagnóstico aislado del 1 de diciembre de 2026
+
+Se ejecutó `RA_ESPERAR_DERIVA=1 RA_MONITOR_COLISION=1 bash ros2_ws/src/brazo_4gdl_coppelia/hito_07/ensayar.sh normal /tmp/ra_diagnostico_h03` en ROS 2 Humble. El ensayo falló; los hashes y registros resumidos están junto a este documento. El bag completo legible quedó en `/tmp/ra_diagnostico_h03/cierre_20261201_125419_oLPCtY/01_normal/bag` y es temporal.
+
+- Desde el primer estado hasta la condición de deriva, la posición x pasó de 0,000036 a 0,045010 m en unos 129 s reales. El comando permanecía en reposo. Las posiciones de las ruedas también cambiaron lentamente: en una muestra previa a la misión, aproximadamente 0,280, 0,319, 0,375 y 0,437 rad. Esto demuestra rotación acumulada, no determina aún la causa del movimiento del chasis ni distingue por sí solo rodadura y deslizamiento.
+- La misión corrigió la posición inicial, informó `cerrada,sujeto`, elevó el tubo e inició VIAJE_B. Terminó con `navegacion_timeout_recorrido` a los 120 s del recorrido. La última odometría fue aproximadamente x=-0,061 m, y=-0,692 m y el tubo permanecía sujeto.
+- El análisis de `/ra_sim/navegacion_estado` muestra repetidas correcciones en `ajustar_pose` hacia el punto intermedio: la base gira y cambia de posición, y el error vuelve a crecer. En muestras del bag, el error de posición fue 0,076, 0,043, 0,075, 0,031 y 0,088 m. Esto identifica una oscilación del conjunto controlador-dinámica, pero no valida una corrección concreta.
+- El monitor registró 724 muestras en TOMA y VIAJE_B sin colisiones detectadas con las comprobaciones implementadas. Su límite de tiempo terminó antes del fallo, por lo que no cubre todo el viaje. No verifica contacto continuo, autocolisiones ni la revisión visual de la toma.
+- En esta corrida la pinza permaneció `cerrada,sujeto` hasta el fallo; no se reprodujo el fallo anterior de pinza detenida. El código permite que la vigilancia local llame a `onParada` si falta la consigna durante 0,5 s de reloj del sistema, pero no está demostrado que eso explique las corridas anteriores.
+
+No se modificaron parámetros, trayectorias ni vigilancias durante este diagnóstico. Pendiente aislar la causa de la deriva, corregir y probar la convergencia a B, verificar la trayectoria visual y repetir los criterios de cierre.

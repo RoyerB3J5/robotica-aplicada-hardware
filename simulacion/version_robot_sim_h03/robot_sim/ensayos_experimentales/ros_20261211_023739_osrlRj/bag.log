@@ -1,0 +1,36 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796974660.423018141] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1796974660.424712013] [rosbag2_storage]: Opened database '/home/royerbj/proyecto_ra/version_robot_sim_h03/robot_sim/ensayos_experimentales/ros_20261211_023739_osrlRj/bag/bag_0.db3' for READ_WRITE.
+[INFO] [1796974660.425394139] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796974660.425414573] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1796974660.425536796] [rosbag2_recorder]: Recording...
+[INFO] [1796974660.528219026] [rosbag2_recorder]: Subscribed to topic '/joint_states'
+[INFO] [1796974660.529598097] [rosbag2_recorder]: Subscribed to topic '/ra_sim/mision_estado'
+[INFO] [1796974660.530720799] [rosbag2_recorder]: Subscribed to topic '/ra_sim/autorizado/cmd_vel'
+[INFO] [1796974660.532272827] [rosbag2_recorder]: Subscribed to topic '/ra_sim/autorizado/toma_cmd'
+[INFO] [1796974660.533257859] [rosbag2_recorder]: Subscribed to topic '/ra_sim/autorizado/garra_cmd'
+[INFO] [1796974660.534968204] [rosbag2_recorder]: Subscribed to topic '/ra_sim/autorizado/parada'
+[INFO] [1796974660.536053083] [rosbag2_recorder]: Subscribed to topic '/ra_sim/manual/cmd_vel'
+[INFO] [1796974660.537364935] [rosbag2_recorder]: Subscribed to topic '/ra_sim/autorizado/tubo_movimiento_cmd'
+[INFO] [1796974660.538641727] [rosbag2_recorder]: Subscribed to topic '/ra_sim/mision_cmd'
+[INFO] [1796974660.539840714] [rosbag2_recorder]: Subscribed to topic '/ra_sim/modo_cmd'
+[INFO] [1796974660.540694193] [rosbag2_recorder]: Subscribed to topic '/ra_sim/modo_estado'
+[INFO] [1796974660.541629331] [rosbag2_recorder]: Subscribed to topic '/ra_sim/navegacion_cmd'
+[INFO] [1796974666.876766311] [rosbag2_recorder]: Subscribed to topic '/ra_sim/auto/cmd_vel'
+[INFO] [1796974666.877471440] [rosbag2_recorder]: Subscribed to topic '/ra_sim/q3_estado'
+[INFO] [1796974666.878372026] [rosbag2_recorder]: Subscribed to topic '/ra_sim/scan'
+[INFO] [1796974666.879316526] [rosbag2_recorder]: Subscribed to topic '/ra_sim/q4_estado'
+[INFO] [1796974666.880214339] [rosbag2_recorder]: Subscribed to topic '/ra_sim/wheels_raw'
+[INFO] [1796974666.881303994] [rosbag2_recorder]: Subscribed to topic '/ra_sim/toma_estado'
+[INFO] [1796974666.882819383] [rosbag2_recorder]: Subscribed to topic '/ra_sim/odom'
+[INFO] [1796974666.883405641] [rosbag2_recorder]: Subscribed to topic '/ra_sim/tubo_movimiento_estado'
+[INFO] [1796974666.885341470] [rosbag2_recorder]: Subscribed to topic '/ra_sim/planta_guardia_estado'
+[INFO] [1796974666.886583639] [rosbag2_recorder]: Subscribed to topic '/ra_sim/q1_estado'
+[INFO] [1796974666.887374899] [rosbag2_recorder]: Subscribed to topic '/ra_sim/sim_time'
+[INFO] [1796974666.888002249] [rosbag2_recorder]: Subscribed to topic '/ra_sim/q2_estado'
+[INFO] [1796974666.888982490] [rosbag2_recorder]: Subscribed to topic '/ra_sim/navegacion_estado'
+[INFO] [1796974666.889717237] [rosbag2_recorder]: Subscribed to topic '/ra_sim/garra_estado'
+[INFO] [1796974666.890516560] [rosbag2_recorder]: Subscribed to topic '/ra_sim/tubo_pose'
+[INFO] [1796974666.890544620] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1796974680.984453546] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1796974680.988128435] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1796974680.988291449] [rosbag2_recorder]: Recording stopped

@@ -1,0 +1,37 @@
+pose=viaje tcp=0.068982,0.000000,0.515245 dedo_A=0.000000 dedo_B=0.000000 colision_A=0 colision_B=0 colision_tubo=0
+pose=aproximacion tcp=0.190000,-0.000000,0.180000 dedo_A=-0.610865 dedo_B=0.610865 colision_A=0 colision_B=0 colision_tubo=0
+pose=toma tcp=0.190000,-0.000000,0.140000 dedo_A=-0.610865 dedo_B=0.610865 colision_A=0 colision_B=0 colision_tubo=0
+pose=entrega tcp=0.190000,-0.650000,0.140000 dedo_A=-0.610865 dedo_B=0.610865 colision_A=0 colision_B=0 colision_tubo=0
+control_colisiones_superpuesto=1 separado=0
+aproximacion_muestra=0 colision_estacion=0 colision_tubo=0
+aproximacion_muestra=1 colision_estacion=0 colision_tubo=0
+aproximacion_muestra=2 colision_estacion=0 colision_tubo=0
+aproximacion_muestra=3 colision_estacion=0 colision_tubo=0
+aproximacion_muestra=4 colision_estacion=0 colision_tubo=0
+aproximacion_muestra=5 colision_estacion=0 colision_tubo=0
+aproximacion_muestra=6 colision_estacion=0 colision_tubo=0
+aproximacion_muestra=7 colision_estacion=0 colision_tubo=0
+aproximacion_muestra=8 colision_estacion=0 colision_tubo=0
+aproximacion_muestra=9 colision_estacion=0 colision_tubo=0
+aproximacion_muestra=10 colision_estacion=0 colision_tubo=0
+recorrido_muestra=0 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=1 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=2 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=3 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=4 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=5 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=6 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=7 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=8 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=9 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=10 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=11 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=12 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=13 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=14 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=15 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=16 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=17 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=18 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=19 colision_A=0 colision_B=0 colision_tubo=0
+recorrido_muestra=20 colision_A=0 colision_B=0 colision_tubo=0

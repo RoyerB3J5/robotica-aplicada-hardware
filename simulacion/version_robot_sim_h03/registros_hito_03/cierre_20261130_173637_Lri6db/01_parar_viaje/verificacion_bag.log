@@ -1,0 +1,14 @@
+[INFO] [1796078240.710562897] [rosbag2_storage]: Opened database '/home/royerbj/proyecto_ra/registros_hito_03/cierre_20261130_173637_Lri6db/01_parar_viaje/bag/bag_0.db3' for READ_ONLY.
+/ra_sim/auto/cmd_vel 775
+/ra_sim/autorizado/cmd_vel 775
+/ra_sim/autorizado/parada 2
+/ra_sim/mision_cmd 1
+/ra_sim/mision_estado 388
+/ra_sim/modo_cmd 2
+/ra_sim/modo_estado 773
+/ra_sim/navegacion_cmd 1
+/ra_sim/navegacion_estado 774
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/ros2_ws/src/brazo_4gdl_coppelia/hito_07/verificar_bag.py", line 18, in <module>
+    raise RuntimeError('Bag sin señales periódicas: ' + ', '.join(sorted(missing)))
+RuntimeError: Bag sin señales periódicas: /ra_sim/garra_estado, /ra_sim/odom, /ra_sim/q1_estado, /ra_sim/q2_estado, /ra_sim/q3_estado, /ra_sim/q4_estado, /ra_sim/scan, /ra_sim/sim_time, /ra_sim/toma_estado, /ra_sim/tubo_movimiento_estado, /ra_sim/tubo_pose

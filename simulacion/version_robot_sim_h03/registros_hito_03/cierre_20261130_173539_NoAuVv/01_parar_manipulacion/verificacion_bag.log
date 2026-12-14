@@ -1,0 +1,36 @@
+[INFO] [1796078168.240162604] [rosbag2_storage]: Opened database '/home/royerbj/proyecto_ra/registros_hito_03/cierre_20261130_173539_NoAuVv/01_parar_manipulacion/bag/bag_0.db3' for READ_ONLY.
+/ra_sim/auto/cmd_vel 489
+/ra_sim/auto/garra_cmd 1
+/ra_sim/auto/q1_cmd 1
+/ra_sim/auto/q2_cmd 1
+/ra_sim/auto/q3_cmd 1
+/ra_sim/auto/q4_cmd 1
+/ra_sim/auto/toma_cmd 1
+/ra_sim/autorizado/cmd_vel 492
+/ra_sim/autorizado/garra_cmd 1
+/ra_sim/autorizado/parada 4
+/ra_sim/autorizado/q1_cmd 1
+/ra_sim/autorizado/q2_cmd 1
+/ra_sim/autorizado/q3_cmd 1
+/ra_sim/autorizado/q4_cmd 1
+/ra_sim/autorizado/toma_cmd 1
+/ra_sim/garra_estado 457
+/ra_sim/mision_cmd 4
+/ra_sim/mision_estado 244
+/ra_sim/modo_cmd 9
+/ra_sim/modo_estado 488
+/ra_sim/navegacion_cmd 3
+/ra_sim/navegacion_estado 487
+/ra_sim/odom 457
+/ra_sim/q1_estado 457
+/ra_sim/q2_estado 457
+/ra_sim/q3_estado 457
+/ra_sim/q4_estado 457
+/ra_sim/scan 456
+/ra_sim/sim_time 457
+/ra_sim/toma_estado 457
+/ra_sim/toma_objetivo 1
+/ra_sim/tubo_movimiento_estado 457
+/ra_sim/tubo_pose 457
+/ra_sim/wheels_raw 457
+OK bag cerrado y legible

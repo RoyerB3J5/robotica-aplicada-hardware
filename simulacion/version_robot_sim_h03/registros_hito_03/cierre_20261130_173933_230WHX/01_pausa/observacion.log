@@ -1,0 +1,25 @@
+0.01 modo_estado=DETENIDO,inicio
+0.02 mision_estado=INACTIVO,espera,ninguna
+14.54 garra_estado=1,detenida,libre,parada
+INICIO: tiempo=14.54 odom=(3.622018252413665e-05, 1.5892136755792705e-06, 0.10140024791100521, 0.0007261628947657835, 3.1019206844319324e-05, 0.0003437712866649173) tubo=1796078392,719075202,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796078392,719075202,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+14.56 modo_estado=DETENIDO,sin_reposo_telemetria_o_fuente
+15.62 modo_estado=AUTO,ninguna
+15.63 mision_estado=PREPARACION,abrir,ninguna
+15.66 garra_estado=1,moviendo,libre,ninguna
+15.75 garra_estado=1,abierta,libre,ninguna
+15.83 mision_estado=PREPARACION,viaje,ninguna
+17.53 mision_estado=VIAJE_A,navegar,ninguna
+17.73 mision_estado=TOMA,aproximar,ninguna
+18.93 mision_estado=TOMA,cerrar,ninguna
+19.05 garra_estado=1,moviendo,libre,ninguna
+19.14 garra_estado=1,cerrada,sujeto,ninguna
+19.23 mision_estado=TOMA,retirar,ninguna
+20.43 mision_estado=VIAJE_B,navegar,ninguna
+ANTES_INTERRUPCION: tiempo=31.16 odom=(0.02413784167336725, 0.0066873436359832965, 0.1014818344302902, -0.019920859911384352, 0.0005835882013650476, -0.002235193201891036) tubo=1796078412,320441209,0.050645607,0.195478725,0.143155594,0.999999981 garra=1796078412,320441209,1,cerrada,sujeto,ninguna mision=VIAJE_B,navegar,ninguna modo=AUTO,ninguna
+31.73 mision_estado=FALLO,bloqueado,navegacion_odometria_ausente
+31.76 garra_estado=1,detenida,sujeto,parada
+31.78 modo_estado=DETENIDO,operador
+31.83 modo_estado=DETENIDO,sin_reposo_telemetria_o_fuente
+31.83 mision_estado=FALLO,bloqueado,inicio_requiere_inactivo_auto_y_telemetria
+DETENIDO_SIN_REANUDAR: tiempo=36.78 odom=(0.0236369910783345, 0.00202245244593559, 0.10148522772078376, -0.0006914775104924875, -5.879452842504769e-05, -0.0010280391482847873) tubo=1796078417,940987749,0.051311662,0.189880493,0.141757139,0.999958631 garra=1796078417,940987749,1,detenida,sujeto,parada mision=FALLO,bloqueado,inicio_requiere_inactivo_auto_y_telemetria modo=DETENIDO,sin_reposo_telemetria_o_fuente
+OK pausa

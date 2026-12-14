@@ -1,0 +1,6 @@
+Prueba dirigida del q reportado en la captura, con el robot en el origen inicial del banco A; 2026-11-29
+Consignas: q1=0.16, q2=0.50, q3=1.57, q4=1.10 rad.
+La telemetría y las cuatro articulaciones se estabilizaron, pero cerrar fue rechazado como `fuera_rango`; la prueba terminó antes de confirmar toma o intentar elevación.
+Estado final: pinza abierta, objeto fallo/fuera_rango; tubo en (0.190, -0.0095, 0.1245) m; q medidos aproximados (0.160, 0.507, 1.571, 1.100) rad.
+La postura, por sí sola, no reproduce la captura si la base está en el origen. FK analítica del URDF estima que el TCP requeriría desplazar la base unos 25 mm en X y -22 mm en Y para aproximarse a la posición nominal del tubo; el error vertical estimado es 6 mm. Esta estimación no sustituye medición de pose ni prueba de colisiones.
+Interpretación: se probó la postura articular con base inicial, no se reprodujo la pose de base de la sesión visual de Royer. No permite concluir que la elevación falle después de un agarre aceptado. Falta registrar la pose mundial de la base de la captura visual para repetirla.

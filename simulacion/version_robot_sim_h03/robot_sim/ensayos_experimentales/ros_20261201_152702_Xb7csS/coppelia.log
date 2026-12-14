@@ -1,0 +1,13 @@
+The X11 connection broke (error 1). Did the X11 server die?
+[CoppeliaSimClient]   loading the CoppeliaSim library...
+[CoppeliaSimClient:loadinfo]   done.
+[CoppeliaSimClient:loadinfo]   launching CoppeliaSim...
+[CoppeliaSim:loadinfo]   Application directory is /home/royerbj/CoppeliaSim_Edu_V4_7_0_rev4_Ubuntu22_04
+[CoppeliaSim:loadinfo]   user settings file is /home/royerbj/.CoppeliaSim/usrset.txt
+[CoppeliaSim:loadinfo]   CoppeliaSim v4.7.0 (rev. 4), flavor: 1, linux
+[CoppeliaSim:loadinfo]   plugin simIK0: loading...
+[CoppeliaSim:loadinfo]   plugin simIK0: done.
+[CoppeliaSim:loadinfo]   primary screen physical dots per inch: 100
+[CoppeliaSim:loadinfo]   display scaling (guessed): 104
+[CoppeliaSim:loadinfo]   loaded the video compression library.
+[CoppeliaSim:loadinfo]   external exit request: 4

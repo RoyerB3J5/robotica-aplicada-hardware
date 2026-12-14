@@ -1,0 +1,15 @@
+Validación ligera de interfaz y sintaxis — Hito 03, paso 3
+Fecha: 2026-11-29
+
+Comando ejecutado en WSL, ROS 2 Humble:
+  /usr/bin/python3 -m py_compile \
+    ros2_ws/src/brazo_4gdl_coppelia/hito_02/base/panel/panel.py \
+    ros2_ws/src/brazo_4gdl_coppelia/hito_02/base/panel/probar_brazo.py \
+    ros2_ws/src/brazo_4gdl_coppelia/hito_03/probar_pinza.py
+  QT_QPA_PLATFORM=offscreen /usr/bin/python3 \
+    ros2_ws/src/brazo_4gdl_coppelia/hito_02/base/panel/probar_brazo.py
+
+Resultado: PASS (código 0)
+Salida: OK: interbloqueos del panel, sujeción del tubo y elevación antes del movimiento de base
+
+Alcance: valida sintaxis Python y lógica sintética del panel; no reemplaza la simulación A/B ni la revisión visual.

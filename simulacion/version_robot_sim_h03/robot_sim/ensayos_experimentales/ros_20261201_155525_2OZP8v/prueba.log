@@ -1,0 +1,9 @@
+FASE INACTIVO,espera,ninguna
+FASE PREPARACION,abrir,ninguna
+FASE PREPARACION,viaje,ninguna
+FASE VIAJE_A,navegar,ninguna
+FASE FALLO,bloqueado,navegacion_modo_ausente
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/version_robot_sim_h03/robot_sim/probar_mision_ros.py", line 35, in <module>
+    assert n.mission.startswith('FINALIZADO,entregado,'), 'mision no completa: '+n.mission
+AssertionError: mision no completa: FALLO,bloqueado,navegacion_modo_ausente

@@ -1,0 +1,5 @@
+MUESTRAS 0 FASES [] ESTADO FALLO
+Traceback (most recent call last):
+  File "/home/royerbj/proyecto_ra/ros2_ws/src/brazo_4gdl_coppelia/hito_07/monitor_colisiones.py", line 54, in <module>
+    if not samples: raise RuntimeError('no se obtuvieron muestras de trayectoria')
+RuntimeError: no se obtuvieron muestras de trayectoria

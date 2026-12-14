@@ -1,0 +1,25 @@
+0.04 modo_estado=DETENIDO,inicio
+0.05 mision_estado=INACTIVO,espera,ninguna
+9.61 garra_estado=1,detenida,libre,parada
+INICIO: tiempo=9.61 odom=(2.947264443030698e-05, -3.463036260031338e-06, 0.10140046460415933, 0.0005904139449961445, -7.001371645735638e-05, 0.0006354247476355126) tubo=1796079009,679645376,0.190000000,-0.009500000,0.124500000,1.000000000 garra=1796079009,679645376,1,detenida,libre,parada mision=INACTIVO,espera,ninguna modo=DETENIDO,inicio
+9.64 modo_estado=DETENIDO,sin_reposo_telemetria_o_fuente
+10.64 modo_estado=AUTO,ninguna
+10.65 mision_estado=PREPARACION,abrir,ninguna
+10.66 garra_estado=1,moviendo,libre,ninguna
+10.75 garra_estado=1,abierta,libre,ninguna
+10.75 mision_estado=PREPARACION,viaje,ninguna
+12.25 mision_estado=VIAJE_A,navegar,ninguna
+12.45 mision_estado=TOMA,aproximar,ninguna
+13.15 mision_estado=TOMA,cerrar,ninguna
+13.27 garra_estado=1,moviendo,libre,ninguna
+13.34 garra_estado=1,cerrada,sujeto,ninguna
+13.35 mision_estado=TOMA,retirar,ninguna
+14.25 mision_estado=VIAJE_B,navegar,ninguna
+73.53 mision_estado=ENTREGA,bajar,ninguna
+74.43 mision_estado=ENTREGA,abrir,ninguna
+74.55 garra_estado=1,moviendo,sujeto,ninguna
+74.64 garra_estado=1,abierta,entregado,ninguna
+74.73 mision_estado=ENTREGA,retirar,ninguna
+75.23 mision_estado=FINALIZADO,entregado,ninguna
+FINAL: tiempo=75.23 odom=(0.002713797134277297, -0.636914090543693, 0.10148314981441642, -7.719031205443215e-05, -0.00014911133453108372, -0.00017483404605046364) tubo=1796079081,617955056,0.190989121,-0.643699384,0.123018583,0.999955467 garra=1796079081,617955056,1,abierta,entregado,ninguna mision=FINALIZADO,entregado,ninguna modo=AUTO,ninguna
+OK normal

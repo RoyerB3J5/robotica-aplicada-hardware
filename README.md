@@ -1,5 +1,7 @@
 # Entrega de trabajo: Raspberry Pi y ESP32
 
+**Para comenzar:** [guía de conexión, Wi-Fi e instalación de hardware](documentacion/GUIA_RASPBERRY_HARDWARE.md). Incluye preparación de Ubuntu, ROS 2, LiDAR y diagnóstico ESP32 después de reinstalar la Raspberry.
+
 Esta copia para GitHub conserva el código, documentos, referencias y registros disponibles en la entrega; omite directorios locales de compilación `build`, `install` y `log` de ROS, cachés de Python, archivos de entorno y tuberías temporales. Es necesario reconstruir los componentes ROS cuando corresponda. No incluye credenciales de redes.
 
 Instantánea de los archivos del proyecto. Es una base para completar el robot y preparar ensayos; **no es un sistema completo listo para mover actuadores**. Las copias son independientes de los originales: las modificaciones posteriores no se sincronizan.

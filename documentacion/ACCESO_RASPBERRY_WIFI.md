@@ -1,5 +1,7 @@
 # Acceso a la Raspberry desde otra ubicación
 
+Para el procedimiento actualizado de la Raspberry reinstalada y la instalación del banco, consulta la [guía de conexión e instalación](GUIA_RASPBERRY_HARDWARE.md). La salida de `sudo netplan get` mencionada abajo puede incluir contraseñas: no la compartas.
+
 La conexión utilizada fue SSH dentro de una red local. Para repetirla en otro lugar, la Raspberry y la laptop deben poder comunicarse dentro de la misma red: por ejemplo, Raspberry por Ethernet al router y laptop por Wi-Fi al mismo router, o ambas por Wi-Fi. No es necesario que ambas utilicen Wi-Fi. La dirección IP puede cambiar en cada red.
 
 La Raspberry no conoce automáticamente las contraseñas de redes nuevas. Para usar Wi-Fi hay que configurar previamente cada red o tener monitor y teclado para configurarla allí. Una alternativa práctica es preparar antes un punto de acceso de un teléfono con nombre y contraseña conocidos, y conectar tanto la Raspberry como la laptop a él. Algunos puntos de acceso o redes de invitados aíslan los dispositivos y no permiten SSH entre ellos; probar el montaje antes de entregarlo.
